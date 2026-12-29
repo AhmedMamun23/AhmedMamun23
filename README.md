@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="#01--about-me">About</a> · <a href="#03--featured-project">Projects</a> · <a href="#04--technical-focus">Skills</a> · <a href="https://github.com/AhmedMamun23#js-contribution-activity">Activity</a> · <a href="https://github.com/AhmedMamun23?tab=repositories">Repositories</a>
+  <a href="#01--about-me">About</a> · <a href="#03--featured-project">Projects</a> · <a href="#release-activity">Releases</a> · <a href="#04--technical-focus">Skills</a> · <a href="https://github.com/AhmedMamun23#js-contribution-activity">Activity</a> · <a href="https://github.com/AhmedMamun23?tab=repositories">Repositories</a>
 </p>
 
 ## 01 / About me
@@ -34,6 +34,14 @@ An Android voice-assistant project combining mobile interfaces, voice interactio
 </p>
 
 [Browse available APK builds](https://github.com/AhmedMamun23/Maisa-Releases/releases). Development is ongoing; features and download availability vary by release.
+
+### Release activity
+
+<p align="center">
+  <img src="./assets/release-dashboard.svg" width="100%" alt="20 recent release entries and 166 APK download events across 10 archived builds, as of December 29, 2026"/>
+</p>
+
+<sub>Snapshot of the 10 most recent published releases in each public release hub, as of 29 December 2026. Download events are asset downloads, not unique users. <a href="https://github.com/AhmedMamun23/MaiSa-AI-Releases/releases">MaiSa AI history</a> · <a href="https://github.com/AhmedMamun23/Maisa-Releases/releases">APK archive history</a></sub>
 
 ## 04 / Technical focus
 
