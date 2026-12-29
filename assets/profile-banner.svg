@@ -11,12 +11,12 @@
 <rect x="1" y="1" width="1038" height="298" rx="23" fill="url(#grid)" stroke="#244968"/>
 <circle cx="840" cy="150" r="152" fill="url(#glow)"/>
 <g fill="none" stroke="#50cee8">
- <circle cx="840" cy="150" r="109" stroke-opacity=".22"/>
+ <circle cx="840" cy="150" r="109" stroke-opacity=".22"><animate attributeName="stroke-opacity" values=".22;.55;.22" dur="4s" repeatCount="indefinite"/></circle>
  <circle cx="840" cy="150" r="91" stroke-opacity=".35" stroke-dasharray="3 11"/>
  <circle cx="840" cy="150" r="69" stroke-opacity=".2"/>
  <path d="M753 84a109 109 0 0 1 113-40M926 215a109 109 0 0 1-122 37" stroke-width="3" stroke-linecap="round"/>
  <path d="M710 150h25m210 0h29M840 21v16m0 226v16" stroke-opacity=".45"/>
- <path d="M757 150h22l10-22 13 49 16-74 17 94 15-79 15 51 13-19h44" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M757 150h22l10-22 13 49 16-74 17 94 15-79 15 51 13-19h44" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="840" cy="41" r="4" fill="#62e7f5" stroke="none"><animateTransform attributeName="transform" type="rotate" from="0 840 150" to="360 840 150" dur="12s" repeatCount="indefinite"/></circle>
 </g>
 <g font-family="Arial, Helvetica, sans-serif">
  <rect x="48" y="43" width="9" height="9" rx="4.5" fill="#55e6f1"/>
