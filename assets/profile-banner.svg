@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Mamun — Android and voice-first AI</title>
+<desc id="desc">A custom navy and cyan developer banner with a signal waveform and orbital rings.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102b46"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#44e8ef"/><stop offset="1" stop-color="#498fff"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#65c9e3" stroke-opacity=".075"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#36daef" stop-opacity=".18"/><stop offset="1" stop-color="#36daef" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1040" height="300" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1038" height="298" rx="23" fill="url(#grid)" stroke="#244968"/>
+<circle cx="840" cy="150" r="152" fill="url(#glow)"/>
+<g fill="none" stroke="#50cee8">
+ <circle cx="840" cy="150" r="109" stroke-opacity=".22"/>
+ <circle cx="840" cy="150" r="91" stroke-opacity=".35" stroke-dasharray="3 11"/>
+ <circle cx="840" cy="150" r="69" stroke-opacity=".2"/>
+ <path d="M753 84a109 109 0 0 1 113-40M926 215a109 109 0 0 1-122 37" stroke-width="3" stroke-linecap="round"/>
+ <path d="M710 150h25m210 0h29M840 21v16m0 226v16" stroke-opacity=".45"/>
+ <path d="M757 150h22l10-22 13 49 16-74 17 94 15-79 15 51 13-19h44" stroke="url(#line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <rect x="48" y="43" width="9" height="9" rx="4.5" fill="#55e6f1"/>
+ <text x="68" y="53" fill="#91bfd1" font-size="15" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+ <text x="44" y="123" fill="#f4faff" font-size="58" font-weight="700" letter-spacing="-2">Ahmed Mamun</text>
+ <text x="48" y="161" fill="#64e4f6" font-size="23" font-weight="600">Android developer · Voice-first AI</text>
+ <path d="M48 185H570" stroke="#35536b"/>
+ <text x="48" y="218" fill="#c1d5e6" font-size="18">Mobile experiences. Intelligent automation.</text>
+ <text x="48" y="244" fill="#c1d5e6" font-size="18">Exploring AI that runs closer to the user.</text>
+ <text x="990" y="276" text-anchor="end" fill="#78a7bb" font-size="12" letter-spacing="2">@AHMEDMAMUN23</text>
+</g>
+</svg>
