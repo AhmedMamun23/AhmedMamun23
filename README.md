@@ -15,7 +15,15 @@ I'm **Ahmed Mamun**, an Android developer building voice-first mobile experience
 
 I'm currently focused on **MaiSa AI**, my personal Android voice-assistant project, and exploring local AI for mobile devices.
 
-## 02 / Featured project
+## 02 / Portfolio at a glance
+
+<p align="center">
+  <img src="./assets/public-stats.svg" width="100%" alt="4 public repositories and 2 Android release hubs"/>
+</p>
+
+<sub>Public repository snapshot · 29 December 2026. <a href="https://github.com/AhmedMamun23?tab=repositories">Live repositories</a> · <a href="https://github.com/AhmedMamun23#js-contribution-activity">Contribution activity</a></sub>
+
+## 03 / Featured project
 
 ### MaiSa AI
 
@@ -28,7 +36,11 @@ An Android voice-assistant project combining mobile interfaces, voice interactio
 
 > Development is ongoing. Features and download availability vary by release.
 
-## 03 / Technical focus
+## 04 / Technical focus
+
+<p align="center">
+  <img src="./assets/skill-badges.svg" width="100%" alt="Kotlin, Android, Jetpack Compose, Voice AI, Automation, GitHub Actions"/>
+</p>
 
 | Area | Technologies and interests |
 | :--- | :--- |
@@ -37,7 +49,7 @@ An Android voice-assistant project combining mobile interfaces, voice interactio
 | **Automation** | App workflows · Function calling · Accessible interfaces |
 | **Build & tooling** | Firebase · GitHub Actions |
 
-## 04 / What I'm exploring
+## 05 / What I'm exploring
 
 - Natural voice interactions for Android
 - Local AI and privacy-conscious mobile experiences
