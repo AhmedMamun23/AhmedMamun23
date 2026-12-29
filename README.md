@@ -4,9 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AhmedMamun23?tab=repositories">Explore repositories</a> ·
-  <a href="https://github.com/AhmedMamun23/MaiSa-AI-Releases/releases">MaiSa AI release notes</a> ·
-  <a href="https://github.com/AhmedMamun23/Maisa-Releases/releases">APK release archive</a>
+  <a href="#01--about-me">About</a> · <a href="#03--featured-project">Projects</a> · <a href="#04--technical-focus">Skills</a> · <a href="https://github.com/AhmedMamun23#js-contribution-activity">Activity</a> · <a href="https://github.com/AhmedMamun23?tab=repositories">Repositories</a>
 </p>
 
 ## 01 / About me
@@ -25,16 +23,17 @@ I'm currently focused on **MaiSa AI**, my personal Android voice-assistant proje
 
 ## 03 / Featured project
 
-### MaiSa AI
+<p align="center">
+  <a href="https://github.com/AhmedMamun23/MaiSa-AI-Releases/releases"><img src="./assets/featured-maisa.svg" width="100%" alt="MaiSa AI flagship Android project — browse release notes"/></a>
+</p>
 
-An Android voice-assistant project combining mobile interfaces, voice interaction and AI-assisted workflows.
+An Android voice-assistant project combining mobile interfaces, voice interaction and AI-assisted workflows. [Explore release notes](https://github.com/AhmedMamun23/MaiSa-AI-Releases/releases).
 
-| Public release hub | What you'll find |
-| :--- | :--- |
-| [MaiSa AI](https://github.com/AhmedMamun23/MaiSa-AI-Releases/releases) | Version history and release notes |
-| [Maisa release archive](https://github.com/AhmedMamun23/Maisa-Releases/releases) | Earlier releases and APK assets where available |
+<p align="center">
+  <a href="https://github.com/AhmedMamun23/Maisa-Releases/releases"><img src="./assets/release-archive.svg" width="100%" alt="Maisa release archive — browse published APK assets"/></a>
+</p>
 
-> Development is ongoing. Features and download availability vary by release.
+[Browse available APK builds](https://github.com/AhmedMamun23/Maisa-Releases/releases). Development is ongoing; features and download availability vary by release.
 
 ## 04 / Technical focus
 
@@ -51,10 +50,11 @@ An Android voice-assistant project combining mobile interfaces, voice interactio
 
 ## 05 / What I'm exploring
 
-- Natural voice interactions for Android
-- Local AI and privacy-conscious mobile experiences
-- Reliable application automation and action verification
-- Clean, responsive mobile interfaces
+| **VOICE** | **INTELLIGENCE** | **ACTION** |
+| :--- | :--- | :--- |
+| Natural voice interactions on Android | Local AI and privacy-conscious design | Reliable app workflows and verification |
+
+My aim is to make mobile AI feel useful, intuitive and easy to control.
 
 ---
 
